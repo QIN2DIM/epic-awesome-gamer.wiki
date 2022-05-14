@@ -58,6 +58,5 @@ Usually, we can automate all the task review work in 5s, while other projects us
 
 ## Disclaimer
 
-(a) The project is open source and free for study and research purposes only, and any entity is prohibited from using the project and its branches to provide any form of paid proxy services.
-
-(b) Please follow the [GNU General Public License v3.0 license](https://github.com/QIN2DIM/epic-awesome-gamer/blob/main/LICENSE) for secondary development.
+1. The project is open source and free for study and research purposes only, and any entity is prohibited from using the project and its branches to provide any form of paid proxy services.
+2. Please follow the [GNU General Public License v3.0 license](https://github.com/QIN2DIM/epic-awesome-gamer/blob/main/LICENSE) for secondary development.
