@@ -1,7 +1,6 @@
-### WIKI
+### WIKI 
 
-1. Introduction
-2. Usage
-3. Advanced
-4. Demo
-5. Shortcomings
+1. [Introduction](https://github.com/QIN2DIM/epic-awesome-gamer/wiki)
+2. [Usage](https://github.com/QIN2DIM/epic-awesome-gamer/wiki/Usage)
+3. [Gallery](https://github.com/QIN2DIM/epic-awesome-gamer/wiki/Gallery)
+4. [Shortcomings](https://github.com/QIN2DIM/epic-awesome-gamer/wiki/Shortcomings)
