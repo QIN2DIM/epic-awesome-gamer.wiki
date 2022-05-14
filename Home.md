@@ -1,5 +1,5 @@
 <div align="center">
-    <h1> EPIC 免费人</h1>
+    <h1> EPIC Awesome Gamer</h1>
     <p>🍷 Gracefully claim weekly free games and monthly content from Epic Store.</p>
     <img src="https://img.shields.io/static/v1?message=reference&color=blue&style=for-the-badge&logo=micropython&label=python">
     <img src="https://img.shields.io/github/license/QIN2DIM/epic-awesome-gamer?style=for-the-badge">
