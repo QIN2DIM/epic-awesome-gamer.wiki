@@ -56,7 +56,7 @@ This project uses the Undetected ChromeDriver + synergy technology route to redu
 
 Usually, we can automate all the task review work in 5s, while other projects usually take several minutes or even require your manual intervention.
 
-## Disclaimer
+## Friendly Tips
 
 1. The project is open source and free for study and research purposes only, and any entity is prohibited from using the project and its branches to provide any form of paid proxy services.
 2. Please follow the [GNU General Public License v3.0 license](https://github.com/QIN2DIM/epic-awesome-gamer/blob/main/LICENSE) for secondary development.
