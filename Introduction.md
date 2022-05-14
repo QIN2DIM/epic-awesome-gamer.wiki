@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 
 **Epic Awesome Gamer** helps players to claim Epic free games gracefully.
 
